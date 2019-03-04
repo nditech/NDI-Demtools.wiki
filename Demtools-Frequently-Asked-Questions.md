@@ -1,5 +1,3 @@
-# Frequently Asked Questions
-
 ## What is a DemTool?
 
 For political organizations and CSOs with low technical and funding capacity, DemTools solve political needs--as identified by the donor community--through well-documented, low cost, open source solutions that have an identified demand are easily replicable, usable and scalable.
